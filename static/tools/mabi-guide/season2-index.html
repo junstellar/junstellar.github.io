@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>육육이의 공략 서재 — 시즌2 전직업</title>
+<style>
+  :root{
+    --paper:#f2efe8;
+    --card:#fbf9f4;
+    --ink:#2a2620;
+    --ink-soft:#6f685c;
+    --gold:#9a7a28;
+    --gold-deep:#6f5514;
+    --gold-soft:#f1e8cf;
+    --gold-line:#d9c795;
+    --line:#e5dfcf;
+    --serif:'Nanum Myeongjo','Batang','AppleMyungjo',Georgia,serif;
+    --sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:radial-gradient(120% 60% at 50% -10%, #f8f5ec 0%, var(--paper) 55%);color:var(--ink);font-family:var(--sans);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px 80px}
+  header{text-align:center;padding:54px 0 26px}
+  .sigil{font-size:26px;color:var(--gold);margin-bottom:12px}
+  .byline{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--gold-deep);margin-bottom:6px}
+  h1{font-family:var(--serif);font-size:clamp(30px,6vw,44px);margin:0;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+  .sub{font-size:13px;color:var(--ink-soft);margin-top:14px;line-height:1.6}
+  .sub a{color:var(--gold-deep);font-weight:600;text-decoration:none}
+  .rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 0;max-width:440px;color:var(--gold)}
+  .rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-line))}
+  .rule::after{background:linear-gradient(90deg,var(--gold-line),transparent)}
+  .rule span{font-size:13px}
+  .grouph{font-family:var(--serif);font-size:15px;letter-spacing:.16em;color:var(--gold-deep);text-transform:uppercase;margin:42px 0 14px;text-align:center}
+  .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+  a.book{
+    display:flex;gap:13px;align-items:center;text-decoration:none;color:var(--ink);
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;
+    transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+  }
+  a.book:hover{transform:translateY(-2px);border-color:var(--gold-line);box-shadow:0 8px 20px -14px rgba(90,70,20,.55)}
+  .book .ic{font-size:24px;flex:0 0 auto}
+  .book .t{font-weight:800;font-size:15px;line-height:1.35;display:block}
+  .book .d{font-size:12px;color:var(--ink-soft);margin-top:2px;display:block}
+  .book .tier{display:inline-block;font-size:10.5px;font-weight:700;border-radius:999px;padding:1px 8px;margin-top:5px;background:var(--gold-soft);color:var(--gold-deep)}
+  .book .tier.up{background:#e2efe6;color:#2e6b4a}
+  .book .tier.down{background:#f6e3de;color:#8c3b2e}
+  footer{margin-top:52px;padding-top:20px;border-top:2px solid var(--gold-line);text-align:center;font-size:12.5px;color:var(--ink-soft);line-height:1.7}
+  footer .sign{font-family:var(--serif);font-size:15px;color:var(--gold-deep);margin-bottom:4px}
+  a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+  /* 최신 업데이트 배너 */
+  .whatsnew{display:block;text-decoration:none;color:inherit;background:linear-gradient(180deg,#fbf4e0,#fbf9f4);border:1px solid var(--gold-line);border-radius:14px;padding:16px 20px;margin:18px 0 6px;box-shadow:0 6px 22px -16px rgba(90,70,20,.5);transition:transform .12s ease,box-shadow .12s ease}
+  .wn-list li a{display:inline-block;color:var(--gold-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;border-radius:4px;padding:0 2px;margin:0;transition:background .12s ease}
+  .wn-list li a:hover{background:var(--gold-soft)}
+  .wn-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:9px}
+  .wn-badge{font-size:12px;font-weight:800;background:#e2efe6;color:#2e6b4a;border-radius:999px;padding:3px 11px}
+  .wn-date{font-family:var(--serif);font-size:14.5px;font-weight:700;color:var(--gold-deep)}
+  .wn-list{margin:6px 0 10px;padding:0;list-style:none;display:grid;gap:6px}
+  .wn-list li{font-size:13.5px;padding-left:15px;position:relative;color:var(--ink);line-height:1.5}
+  .wn-list li::before{content:"·";position:absolute;left:3px;color:var(--gold);font-weight:800}
+  .wn-list li b{color:var(--gold-deep)}
+  .wn-more{display:inline-block;font-size:12.5px;font-weight:800;color:var(--gold-deep);text-decoration:none;border-top:1px dashed var(--gold-line);padding-top:9px;margin-top:2px;width:100%}
+  .wn-more:hover{color:var(--gold)}
+  .book .nu{display:inline-block;font-size:9.5px;font-weight:800;background:#e2efe6;color:#2e6b4a;border-radius:999px;padding:1px 6px;margin-left:6px;vertical-align:1.5px;letter-spacing:.02em}
+</style>
+<script data-goatcounter="https://junstellar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta name="robots" content="noindex">
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <p><a href="./index.html">← 시즌3 서재</a> · 시즌2 종료 시점의 보관본입니다.</p>
+  <div class="sigil">📚</div>
+  <div class="byline">육육이의</div>
+  <h1>공략 서재</h1>
+  <div class="rule"><span>✦ 마비노기 모바일 시즌 2 · 빛과 어둠 · 전직업 ✦</span></div>
+  <p class="sub">
+    <a href="https://gall.dcinside.com/mgallery/board/lists/?id=enban" target="_blank" rel="noopener">에반(마비노기 모바일) 마이너 갤러리</a>
+    글을 참고해 직업별로 정리한 비공식 공략집 · <b>마지막 업데이트: 2026-11-14</b><br>
+    공식 패치·룬 통계·유튜브·갤러리 제보를 대조해 직업별로 요약·재구성합니다. 자료 기준일은 각 권에서 확인하세요.
+    원문은 옮기지 않고 각 항목에 근거 링크만 남깁니다 · 티어·세팅 평가는 여론과 실측 자료에 대한 엮은이의 해석입니다.
+  </p>
+</header>
+
+<!-- WHATSNEW:latest (매 실행 시 최신 갱신 요약으로 이 블록을 교체 · 각 li는 해당 본문 앵커로 직접 링크) -->
+<div class="whatsnew">
+  <div class="wn-top"><span class="wn-badge">🆕 최신 업데이트</span><span class="wn-date">2026-11-14 · 시즌2 전 직업 점검</span><span style="font-size:11.5px;color:var(--ink-soft)">채용률 11/9 · 공식 패치 11/12까지</span></div>
+  <ul class="wn-list">
+    <li><b>21개 직업</b> — 각 공략 앞에 11/9 장신구·무기·엠블럼·방어구 통계를 추가했습니다.</li>
+    <li><a href="./archer.html#u20261114">궁수</a> 무기·엠블럼 1위 교체 · <a href="./longbow.html#u20261114">장궁</a> 엠블럼 0.9%p 차이</li>
+    <li><a href="./fighter.html#u20261114">격투가</a> 열혈 57.6% · <a href="./monk.html#u20261114">수도사</a> 백금 천칭 90.8% · <a href="./sword.html#u20261114">검술사</a> 중검 오류 수정</li>
+    <li><a href="./youtube-season2.html#update-20261114">11월 공식 패치·시즌3 예고 →</a></li>
+  </ul>
+  <a class="wn-more" href="./changelog.html#release-20261114">전체 업데이트 내역 보기 →</a>
+</div>
+
+<div class="grouph">근접 · 전사 계열</div>
+<div class="shelf">
+  <a class="book" href="./sword.html"><span class="ic">⚔️</span><span><span class="t">검술사</span><span class="d">관통·평정·일섬 · 손컨 선택지</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./greatsword.html"><span class="ic">🗡️</span><span><span class="t">대검전사</span><span class="d">탄력·광전사·절단 · 개조 456 · 강타·보조</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./knight.html"><span class="ic">🛡️</span><span><span class="t">기사</span><span class="d">돌파·지진·용기 · 156 · 강타</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./rogue.html"><span class="ic">🔪</span><span><span class="t">도적</span><span class="d">폭발·덫·땅거미 · 방해·강타·이동</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./fighter.html"><span class="ic">👊</span><span><span class="t">격투가</span><span class="d">승천·전진·열혈 · 45 + 6 / 1 · 강타 · 이동 · 보조</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./warrior.html"><span class="ic">⛨</span><span><span class="t">전사 (검방)</span><span class="d">붕괴·돌격·패기 · 개조 246 · 강방+이/생</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./dualblade.html"><span class="ic">🗡️</span><span><span class="t">듀얼블레이드</span><span class="d">천침·교차·강화 · 145 · 연타</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+</div>
+
+<div class="grouph">원거리 · 궁수 계열</div>
+<div class="shelf">
+  <a class="book" href="./archer.html"><span class="ic">🏹</span><span><span class="t">궁수</span><span class="d">닻·매·몰아침 · 스탯·세공</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./crossbow.html"><span class="ic">🎯</span><span><span class="t">석궁사수</span><span class="d">꿰뚫음·화약·산탄 · 34 + 1 / 2 / 6 · 원소</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./longbow.html"><span class="ic">🌲</span><span><span class="t">장궁병</span><span class="d">돌개·초음파·호응 · 10/1 패치·참고 개조</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+</div>
+
+<div class="grouph">마법 계열</div>
+<div class="shelf">
+  <a class="book" href="./mage.html"><span class="ic">🪄</span><span><span class="t">마법사</span><span class="d">계시 · 서리가시/빙창 · 개조</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./fire.html"><span class="ic">🔥</span><span><span class="t">화염술사</span><span class="d">폭분청 · 스탯·세공 · 개조 136</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./ice.html"><span class="ic">❄️</span><span><span class="t">빙결술사</span><span class="d">빙하·설원·북풍 · 456 · 원소</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./storm.html"><span class="ic">⚡</span><span><span class="t">전격술사</span><span class="d">섬광·폭풍우·도관 · 245 · 원소</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./dark.html"><span class="ic">🌑</span><span><span class="t">암흑술사</span><span class="d">절제·구속·광기 · 135 · 방해</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+</div>
+
+<div class="grouph">지원 · 힐 계열</div>
+<div class="shelf">
+  <a class="book" href="./priest.html"><span class="ic">⛪</span><span><span class="t">사제</span><span class="d">집성심 · 스탯·세공 · 개조</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./healer.html"><span class="ic">💚</span><span><span class="t">힐러</span><span class="d">광륜·가호·물결 · 345 · 보조 · 연타</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./monk.html"><span class="ic">👊</span><span><span class="t">수도사</span><span class="d">인뇌등 · 스탯 근거 · 실전 운용</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./bard.html"><span class="ic">🎻</span><span><span class="t">음유시인</span><span class="d">무아·합주·기만 · 346 · 방해</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./musician.html"><span class="ic">🎺</span><span><span class="t">악사</span><span class="d">조율·순환·종장 · 345 · 방해</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+  <a class="book" href="./dancer.html"><span class="ic">💃</span><span><span class="t">댄서</span><span class="d">발걸음·전환·환호 · 35 + 1 / 6 · 이동</span><br><span class="tier up">11/9 통계 반영</span><span class="nu">NEW</span></span></a>
+</div>
+
+<div class="grouph">영상 · 유튜브 요약</div>
+<div class="shelf">
+  <a class="book" href="./youtube-season2.html"><span class="ic">🎬</span><span><span class="t">시즌2 유튜브 공략 총정리</span><span class="d">11월 채용률·공식 패치 참고 · 이전 영상 요약 보관</span><br><span class="tier up">11/14 자료 점검</span></span></a>
+</div>
+
+<div class="grouph">기록</div>
+<div class="shelf">
+  <a class="book" href="./changelog.html"><span class="ic">🗒️</span><span><span class="t">업데이트 내역 (릴리즈 노트)</span><span class="d">주차별 갱신 이력 — 어떤 직업이 언제 왜 바뀌었나</span><br><span class="tier">매주 토요일 밤 갱신</span></span></a>
+</div>
+
+<div class="grouph">소장용</div>
+<div class="shelf">
+  <a class="book" href="./allinone.html" download="육육이의_공략서재_올인원.html"><span class="ic">💾</span><span><span class="t">올인원 파일로 소장하기</span><span class="d">21권 내장 단일 HTML — 오프라인에서도 동작</span><br><span class="tier">다운로드 (약 0.8MB)</span></span></a>
+</div>
+
+<footer>
+  <div class="sign">📚 육육이의 공략 서재 📚</div>
+  정리: 육육이 · 출처: 에반(마비노기 모바일) 마이너 갤러리 · 페이지 갱신일 2026-11-14 · 직업별 자료 기준일 별도<br>
+  시즌2 전 직업 11/9 채용률 반영 · 이전 실측과 세팅의 기준일은 각 공략에 표시합니다.<br>
+  본 페이지는 넥슨·데브캣과 무관한 비공식 팬 콘텐츠이며, 갤러리 여론은 요약·재구성해 수록합니다
+</footer>
+
+</div>
+
+</body>
+</html>
